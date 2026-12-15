@@ -1,12 +1,12 @@
 {
-    "version": "0.2.9",
+    "version": "0.2.10",
     "description": "Desktop file viewer and editor built with Rust and GPUI Kit.",
     "homepage": "https://github.com/Super1Windcloud/SuperfileView",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Super1Windcloud/SuperfileView/releases/download/v0.2.9/superfile-v0.2.9-windows-x86_64.zip",
-            "hash": "868d35573f291aec9bcc17e7c72688fb0fdcd61c7a0cbe17b6204dd1d1926714"
+            "url": "https://github.com/Super1Windcloud/SuperfileView/releases/download/v0.2.10/superfile-v0.2.10-windows-x86_64.zip",
+            "hash": "f1bc93701853745242c033c134fb3560ed2f1858100b54302a24a7b5e5324d31"
         }
     },
     "bin": "superfile.exe",
